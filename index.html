@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rizal Ramadhan — Full-Stack Developer</title>
+  <meta name="description" content="Portofolio Rizal Ramadhan — Full-Stack & Mobile Developer (Laravel, Flutter, Next.js, TypeScript)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>rizal.dev</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#about">Tentang</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Ganti tema" title="Ganti tema">
+        <span id="themeIcon">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">Tersedia untuk proyek &amp; kolaborasi</div>
+          <h1 class="hero-title">
+            Halo, saya <span class="accent">Rizal Ramadhan</span>.<br />
+            Membangun aplikasi web &amp; mobile yang siap produksi.
+          </h1>
+          <p class="hero-subtitle">
+            Full-Stack Developer dengan fokus pada ekosistem <strong>Laravel</strong>, <strong>Flutter</strong>, dan <strong>Next.js / TypeScript</strong>. Berpengalaman merancang arsitektur backend, integrasi payment &amp; real-time, hingga antarmuka modern.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Lihat Proyek Unggulan</a>
+            <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero-visual.jpg" alt="Ilustrasi workspace Full-Stack Developer" class="hero-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Stack -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <span class="section-tag">01 / Keahlian</span>
+        <h2>Tech Stack Utama</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <h3>Backend &amp; API</h3>
+          <p>Laravel 12, PHP 8.2+, REST API (Sanctum), Laravel Reverb (WebSocket), Filament Admin, Midtrans Payment.</p>
+        </div>
+        <div class="stack-card">
+          <h3>Frontend &amp; Full-Stack JS</h3>
+          <p>Next.js (App Router), React, TypeScript, Tailwind CSS, Prisma ORM, NextAuth.</p>
+        </div>
+        <div class="stack-card">
+          <h3>Mobile &amp; Infrastruktur</h3>
+          <p>Flutter (Dart), PostgreSQL, Supabase, Docker Compose, AWS S3, Firebase.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <span class="section-tag">02 / Karya Pilihan</span>
+        <h2>Proyek Unggulan</h2>
+        <p class="section-desc">Dua proyek utama yang merepresentasikan kemampuan end-to-end dari sisi backend, mobile, hingga CMS web modern.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Nebengo -->
+        <article class="project-card" data-project="nebengo">
+          <div class="project-thumb">
+            <img src="assets/nebengo-preview.jpg" alt="Preview antarmuka Nebengo mobile app dan admin dashboard" loading="lazy" />
+          </div>
+          <div class="project-top">
+            <span class="project-type">Full-Stack &amp; Mobile</span>
+            <span class="project-badge">End-to-End Platform</span>
+          </div>
+          <h3>Nebengo — Platform Ride-Sharing &amp; Mobile App</h3>
+          <p class="project-summary">
+            Ekosistem transportasi berbasis ride-sharing yang terdiri dari backend API, panel admin, dan aplikasi mobile Flutter. Mendukung manajemen perjalanan, pemesanan, verifikasi dokumen driver, rating, pembayaran, serta pembaruan real-time.
+          </p>
+          <ul class="project-highlights">
+            <li>Backend Laravel 12 + Sanctum &amp; Admin Panel Filament 5</li>
+            <li>Real-time event broadcasting dengan Laravel Reverb</li>
+            <li>Integrasi pembayaran Midtrans, Firebase, &amp; AWS S3</li>
+            <li>Aplikasi lintas platform dengan Flutter</li>
+          </ul>
+          <div class="tech-tags">
+            <span>Laravel 12</span>
+            <span>Filament 5</span>
+            <span>Flutter</span>
+            <span>Reverb</span>
+            <span>Midtrans</span>
+            <span>Docker</span>
+          </div>
+          <div class="project-footer">
+            <button class="btn btn-sm btn-outline open-modal" type="button" data-project="nebengo">
+              Detail Arsitektur
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2: Wedding Invitation App -->
+        <article class="project-card" data-project="wedding">
+          <div class="project-thumb">
+            <img src="assets/wedding-preview.jpg" alt="Preview antarmuka Digital Wedding Invitation CMS" loading="lazy" />
+          </div>
+          <div class="project-top">
+            <span class="project-type">Web Full-Stack &amp; CMS</span>
+            <span class="project-badge">Modern Web</span>
+          </div>
+          <h3>Digital Wedding Invitation CMS</h3>
+          <p class="project-summary">
+            Aplikasi manajemen konten (CMS) dan halaman publik dinamis untuk undangan pernikahan digital. Memungkinkan admin mengelola data mempelai, galeri foto, serta tata letak undangan dengan rute publik berbasis slug.
+          </p>
+          <ul class="project-highlights">
+            <li>Next.js 14 App Router dengan SSR untuk performa cepat</li>
+            <li>Type-safe penuh menggunakan TypeScript &amp; Prisma ORM</li>
+            <li>Autentikasi admin terlindungi dengan NextAuth</li>
+            <li>Database PostgreSQL &amp; integrasi Supabase</li>
+          </ul>
+          <div class="tech-tags">
+            <span>Next.js 14</span>
+            <span>TypeScript</span>
+            <span>Prisma</span>
+            <span>PostgreSQL</span>
+            <span>NextAuth</span>
+            <span>Tailwind CSS</span>
+          </div>
+          <div class="project-footer">
+            <button class="btn btn-sm btn-outline open-modal" type="button" data-project="wedding">
+              Detail Arsitektur
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <span class="section-tag">03 / Kontak</span>
+        <h2>Mari Berkolaborasi</h2>
+        <p>
+          Tertarik berdiskusi tentang pengembangan aplikasi web, mobile, atau peluang kerja sama? Silakan hubungi saya melalui email atau GitHub.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:izalr909@gmail.com" class="btn btn-primary">izalr909@gmail.com</a>
+          <button id="copyEmailBtn" class="btn btn-ghost" type="button" data-email="izalr909@gmail.com">
+            Salin Email
+          </button>
+          <a href="https://wa.me/628975615327" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            WhatsApp (0897-5615-327)
+          </a>
+          <a href="https://github.com/rizalramadhan123" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>&copy; <span id="year"></span> Rizal Ramadhan. Dibuat dengan HTML, CSS, &amp; JavaScript.</p>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="closeModalBtn" class="modal-close" type="button" aria-label="Tutup modal">&times;</button>
+      <img id="modalImage" class="modal-img" src="" alt="" hidden />
+      <span id="modalTag" class="project-type"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="modal-section">
+        <h4>Komponen &amp; Fitur Utama</h4>
+        <ul id="modalFeatures"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>Teknologi</h4>
+        <div id="modalTech" class="tech-tags"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>Email disalin ke clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
